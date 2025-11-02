@@ -1,0 +1,93 @@
+version: '3.8'
+
+services:
+  # Ollama AI Service - Local AI Model
+  ollama:
+    image: ollama/ollama:latest
+    container_name: fashion-ai-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    networks:
+      - fashion-network
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    # Note: GPU support is optional. If you don't have GPU, remove the deploy section above
+    # The model will run on CPU (slower but functional)
+
+  # Model Initializer - Downloads base model and creates custom model
+  ollama-model-init:
+    image: ollama/ollama:latest
+    container_name: fashion-ai-model-init
+    volumes:
+      - ollama-data:/root/.ollama
+      - ./Modelfile:/tmp/Modelfile:ro
+    networks:
+      - fashion-network
+    depends_on:
+      - ollama
+    entrypoint: /bin/sh
+    command: 
+      - -c
+      - |
+        echo "⏳ Ollama servisinin hazır olması bekleniyor..."
+        sleep 15
+        
+        echo "🔍 LLaVA base model kontrol ediliyor..."
+        if ! ollama list | grep -q "llava"; then
+          echo "📥 LLaVA model indiriliyor (5-15 dakika sürebilir)..."
+          ollama pull llava
+          echo "✅ LLaVA model indirildi!"
+        else
+          echo "✅ LLaVA model zaten mevcut!"
+        fi
+        
+        echo "🎨 Fashion Expert özel modeli kontrol ediliyor..."
+        if ! ollama list | grep -q "fashion-expert"; then
+          echo "🔧 Fashion Expert modeli oluşturuluyor..."
+          ollama create fashion-expert -f /tmp/Modelfile
+          echo "✅ Fashion Expert modeli oluşturuldu!"
+        else
+          echo "✅ Fashion Expert modeli zaten mevcut!"
+        fi
+        
+        echo "📋 Mevcut modeller:"
+        ollama list
+        echo "🎉 Tüm modeller hazır!"
+    restart: "no"
+
+  # Spring Boot Application
+  fashion-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fashion-api-service
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=fashion-expert
+      - OLLAMA_TIMEOUT=900000
+    depends_on:
+      - ollama
+      - ollama-model-init
+    networks:
+      - fashion-network
+    restart: unless-stopped
+
+networks:
+  fashion-network:
+    driver: bridge
+
+volumes:
+  ollama-data:
+    driver: local
+

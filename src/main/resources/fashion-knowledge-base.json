@@ -1,0 +1,260 @@
+{
+  "colorCombinations": [
+    {
+      "id": "cc001",
+      "primaryColor": "Lacivert",
+      "complementaryColors": ["Beyaz", "Açık Mavi", "Bej", "Gri"],
+      "avoidColors": ["Siyah", "Kahverengi"],
+      "description": "Lacivert klasik ve her zaman şık bir seçimdir. Beyaz ile mükemmel kontrast oluşturur.",
+      "occasion": ["İş", "Günlük", "Resmi"]
+    },
+    {
+      "id": "cc002",
+      "primaryColor": "Beyaz",
+      "complementaryColors": ["Lacivert", "Siyah", "Gri", "Bej", "Haki"],
+      "avoidColors": [],
+      "description": "Beyaz evrensel bir renktir ve neredeyse her renkle uyumludur.",
+      "occasion": ["İş", "Günlük", "Resmi", "Spor"]
+    },
+    {
+      "id": "cc003",
+      "primaryColor": "Siyah",
+      "complementaryColors": ["Beyaz", "Gri", "Açık Mavi"],
+      "avoidColors": ["Kahverengi", "Koyu Lacivert"],
+      "description": "Siyah şık ve zarif bir seçimdir. Açık renklerle kontrast oluşturmak önemlidir.",
+      "occasion": ["İş", "Resmi", "Gece"]
+    },
+    {
+      "id": "cc004",
+      "primaryColor": "Gri",
+      "complementaryColors": ["Beyaz", "Lacivert", "Bordo", "Pembe", "Siyah"],
+      "avoidColors": [],
+      "description": "Gri nötr ve şık bir renktir. Hem resmi hem günlük kombinlerde kullanılabilir.",
+      "occasion": ["İş", "Günlük", "Resmi"]
+    },
+    {
+      "id": "cc005",
+      "primaryColor": "Bej/Krem",
+      "complementaryColors": ["Beyaz", "Lacivert", "Kahverengi", "Haki"],
+      "avoidColors": ["Açık Sarı", "Turuncu"],
+      "description": "Bej/Krem doğal ve yumuşak bir görünüm sağlar. Minimal stil için idealdir.",
+      "occasion": ["Günlük", "İş", "Rahat"]
+    },
+    {
+      "id": "cc006",
+      "primaryColor": "Haki/Yeşil",
+      "complementaryColors": ["Beyaz", "Bej", "Kahverengi", "Lacivert"],
+      "avoidColors": ["Turuncu", "Parlak Kırmızı"],
+      "description": "Haki modern ve trend bir renktir. Doğal tonlarla mükemmel uyum sağlar.",
+      "occasion": ["Günlük", "Rahat", "Outdoor"]
+    },
+    {
+      "id": "cc007",
+      "primaryColor": "Bordo/Vişne",
+      "complementaryColors": ["Gri", "Beyaz", "Bej", "Lacivert"],
+      "avoidColors": ["Turuncu", "Yeşil"],
+      "description": "Bordo sofistike ve şık bir seçimdir. Özellikle sonbahar-kış sezonunda tercih edilir.",
+      "occasion": ["İş", "Resmi", "Günlük"]
+    },
+    {
+      "id": "cc008",
+      "primaryColor": "Açık Mavi",
+      "complementaryColors": ["Beyaz", "Bej", "Gri", "Lacivert", "Kahverengi"],
+      "avoidColors": ["Turuncu"],
+      "description": "Açık mavi fresh ve temiz bir görünüm sağlar. Hem resmi hem günlük stil için uygundur.",
+      "occasion": ["İş", "Günlük", "Rahat"]
+    }
+  ],
+  "styleRules": [
+    {
+      "id": "sr001",
+      "rule": "Slim Fit Pantolon + Regular Fit Gömlek",
+      "description": "Dar pantolon ile normal kesim gömlek dengeli bir silüet oluşturur.",
+      "suitableFor": ["İş", "Günlük"],
+      "bodyTypes": ["Normal", "Atletik"]
+    },
+    {
+      "id": "sr002",
+      "rule": "Bol Pantolon + Fitted Üst",
+      "description": "Oversized pantolon ile dar üst modern ve trendy bir görünüm sağlar.",
+      "suitableFor": ["Günlük", "Sokak Stili"],
+      "bodyTypes": ["İnce", "Normal"]
+    },
+    {
+      "id": "sr003",
+      "rule": "Çizgili + Düz",
+      "description": "Çizgili parça ile düz renkli parça birleştirilmelidir. İki çizgili parça bir arada kullanılmamalı.",
+      "suitableFor": ["İş", "Günlük", "Resmi"],
+      "bodyTypes": ["Tüm Tipler"]
+    },
+    {
+      "id": "sr004",
+      "rule": "Desen Karmaşası",
+      "description": "Aynı kombinasyonda maksimum 1 desenli parça olmalı. Diğer parçalar düz renk tercih edilmeli.",
+      "suitableFor": ["Tüm Durumlar"],
+      "bodyTypes": ["Tüm Tipler"]
+    },
+    {
+      "id": "sr005",
+      "rule": "Casual Chic",
+      "description": "Şık pantolon + rahat gömlek kombinasyonu hem rahat hem şık görünüm sağlar.",
+      "suitableFor": ["Günlük", "Sosyal Etkinlikler"],
+      "bodyTypes": ["Tüm Tipler"]
+    }
+  ],
+  "fabricCombinations": [
+    {
+      "id": "fc001",
+      "fabric1": "Denim",
+      "fabric2": "Pamuk",
+      "compatibility": "Mükemmel",
+      "description": "Denim pantolon ve pamuklu gömlek klasik ve rahat bir kombinasyondur."
+    },
+    {
+      "id": "fc002",
+      "fabric1": "Keten",
+      "fabric2": "Keten",
+      "compatibility": "İyi",
+      "description": "Yazlık ve serin bir kombin için idealdir. Doğal ve rahat görünüm."
+    },
+    {
+      "id": "fc003",
+      "fabric1": "Yün/Kumaş Pantolon",
+      "fabric2": "Oxford Gömlek",
+      "compatibility": "Mükemmel",
+      "description": "Business casual için ideal kombinasyon. Şık ve profesyonel."
+    },
+    {
+      "id": "fc004",
+      "fabric1": "Kadife",
+      "fabric2": "Pamuk",
+      "compatibility": "İyi",
+      "description": "Sonbahar-kış için sofistike bir seçim."
+    },
+    {
+      "id": "fc005",
+      "fabric1": "Saten/Parlak",
+      "fabric2": "Mat Kumaş",
+      "compatibility": "İyi",
+      "description": "Kontrast doku ilginç görsel efekt yaratır."
+    }
+  ],
+  "seasonalRecommendations": [
+    {
+      "season": "İlkbahar",
+      "colors": ["Açık Mavi", "Beyaz", "Bej", "Açık Gri", "Pastel Tonlar"],
+      "fabrics": ["Pamuk", "Keten", "İnce Denim"],
+      "styles": ["Hafif", "Rahat", "Fresh"]
+    },
+    {
+      "season": "Yaz",
+      "colors": ["Beyaz", "Açık Mavi", "Bej", "Krem", "Pastel"],
+      "fabrics": ["Keten", "İnce Pamuk", "Seersucker"],
+      "styles": ["Rahat", "Hafif", "Serin"]
+    },
+    {
+      "season": "Sonbahar",
+      "colors": ["Bordo", "Kahverengi", "Haki", "Koyu Yeşil", "Turuncu Tonları"],
+      "fabrics": ["Kadife", "Kalın Pamuk", "Yün Karışımı"],
+      "styles": ["Layered", "Sıcak", "Doğal"]
+    },
+    {
+      "season": "Kış",
+      "colors": ["Lacivert", "Siyah", "Gri", "Bordo", "Koyu Yeşil"],
+      "fabrics": ["Yün", "Kalın Denim", "Kadife"],
+      "styles": ["Katmanlı", "Sıcak", "Klasik"]
+    }
+  ],
+  "occasionGuidelines": [
+    {
+      "occasion": "İş/Ofis",
+      "description": "Profesyonel ve şık görünüm",
+      "recommended": {
+        "pants": ["Kumaş Pantolon", "Chino", "Slim Fit Pantolon"],
+        "tops": ["Oxford Gömlek", "Dress Shirt", "Polo (Casual Friday)"],
+        "colors": ["Lacivert", "Gri", "Beyaz", "Açık Mavi"],
+        "avoid": ["Yırtık Jean", "Parlak Renkler", "Spor Giysiler"]
+      }
+    },
+    {
+      "occasion": "Günlük",
+      "description": "Rahat ve stilli",
+      "recommended": {
+        "pants": ["Jean", "Chino", "Kargo Pantolon"],
+        "tops": ["T-shirt", "Polo", "Casual Gömlek", "Henley"],
+        "colors": ["Her Renk Uygun"],
+        "avoid": ["Aşırı Resmi Giysiler"]
+      }
+    },
+    {
+      "occasion": "Resmi Etkinlik",
+      "description": "Zarif ve sofistike",
+      "recommended": {
+        "pants": ["Kumaş Pantolon", "Smokin Pantolonu"],
+        "tops": ["Dress Shirt", "Kol Düğmeli Gömlek"],
+        "colors": ["Siyah", "Lacivert", "Beyaz", "Koyu Gri"],
+        "avoid": ["Jean", "Spor Ayakkabı", "Casual Giysiler"]
+      }
+    },
+    {
+      "occasion": "Randevu/Akşam Yemeği",
+      "description": "Şık ama rahat",
+      "recommended": {
+        "pants": ["Chino", "Slim Jean", "Kumaş Pantolon"],
+        "tops": ["Gömlek (Kol Sıvalı)", "Polo", "Henley"],
+        "colors": ["Lacivert", "Gri", "Bordo", "Beyaz"],
+        "avoid": ["Spor Giysiler", "Yırtık Kıyafetler"]
+      }
+    },
+    {
+      "occasion": "Spor/Outdoor",
+      "description": "Rahat ve fonksiyonel",
+      "recommended": {
+        "pants": ["Jean", "Kargo", "Jogger"],
+        "tops": ["T-shirt", "Sweatshirt", "Outdoor Gömlek"],
+        "colors": ["Her Renk"],
+        "avoid": ["Beyaz Pantolon (Kirlenme Riski)"]
+      }
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Çok dar pantolon + çok dar gömlek",
+      "why": "Rahatsız görünüm, hareket zorluğu",
+      "instead": "Bir parça fitted, diğeri regular fit olmalı"
+    },
+    {
+      "mistake": "Çok bol pantolon + çok bol gömlek",
+      "why": "Formless ve dağınık görünüm",
+      "instead": "Bir parça bol, diğeri fitted olmalı"
+    },
+    {
+      "mistake": "Benzer tonlarda head-to-toe tek renk",
+      "why": "Monoton ve sıkıcı",
+      "instead": "Ton farkları veya kontrast ekleyin"
+    },
+    {
+      "mistake": "Çok fazla desen bir arada",
+      "why": "Görsel kalabalık, göze hoş gelmeyen",
+      "instead": "Maksimum 1 desenli parça"
+    },
+    {
+      "mistake": "Yanlış fit/beden",
+      "why": "En iyi kombin bile yanlış bedende kötü görünür",
+      "instead": "Doğru beden seçimi kritiktir"
+    }
+  ],
+  "quickTips": [
+    "Şüphe duyduğunuzda nötr renkleri tercih edin (Beyaz, Gri, Lacivert)",
+    "Fit/Kesim, renk ve stilden daha önemlidir",
+    "Minimal ve sade her zaman şıktır",
+    "Aksesuar yerine kaliteli temel parçalara yatırım yapın",
+    "Bir kombinasyonda maksimum 3 ana renk kullanın",
+    "Kontrast oluşturmak için açık/koyu denge önemlidir",
+    "Vücut tipinize uygun kesim seçin",
+    "Kumaş kalitesi genel görünümü etkiler",
+    "Sezona uygun renk ve kumaş tercih edin",
+    "Ortama uygun giyinin - overdressed veya underdressed olmayın"
+  ]
+}
+
