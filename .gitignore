@@ -34,3 +34,10 @@ logs/
 # Test outputs
 test-results/
 *.json.backup
+
+# Kaggle data scripts
+scripts/data/data/
+scripts/data/*.csv
+scripts/data/.kaggle/
+scripts/data/fashion-knowledge-base-*.json
+scripts/data/updated-*.json

@@ -87,6 +87,8 @@ curl -X POST http://localhost:8080/api/outfit/recommend \
 **Kullanım:** Özel moda kuralları ve renk kombinasyonları
 
 **Özelleştirme:**
+
+**Manuel Düzenleme:**
 ```bash
 # Bilgi bankasını düzenle
 notepad src/main/resources/fashion-knowledge-base.json
@@ -94,6 +96,18 @@ notepad src/main/resources/fashion-knowledge-base.json
 # Uygulamayı yeniden başlat
 docker-compose restart fashion-api
 ```
+
+**Kaggle'dan Veri Çekme (Yeni!):**
+```bash
+# Kaggle API kurulumu (ilk sefer)
+pip install kaggle
+# Kaggle'dan token alıp ~/.kaggle/kaggle.json'a yerleştirin
+
+# Dataset indir ve dönüştür
+python scripts/data/fetch_from_kaggle.py username/dataset-name
+```
+
+📚 **Detaylı Kullanım:** [scripts/data/KAGGLE_README.md](scripts/data/KAGGLE_README.md)
 
 **İçerik:**
 - 8 renk kombinasyonu kuralı
